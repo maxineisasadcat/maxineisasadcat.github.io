@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sad cat's disco</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Your CSS and JS -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header> 
+        <h1 id="main-title">sad cat's disco</h1>
+        <p> wellcome to my lil weird universe :3 </p>
+    </header>
+
+    <nav>
+        <a href="#" class="nav-link active-nav" data-target="home">Home</a>
+        <a href="#" class="nav-link" data-target="about">About</a>
+        <a href="#" class="nav-link" data-target="diary">Diary</a>
+        <a href="#" class="nav-link" data-target="favorites">Favorites</a>
+    </nav>
+
+    <main>
+        <!-- PAGE 1: HOME -->
+        <div id="home-page" class="page-content active-page">
+            <div class="home-top-row">
+                <div class="profile-box">
+                    <!-- Updated the image name here! -->
+                    <a href="#" class="nav-link" data-target="album">
+                        <img src="xoxo.jpg" alt="ME!" class="profile-pic" style="cursor: pointer;">
+                    </a>
+                    <h2>Max</h2>
+                    <p>sad cat in the disco</p>
+                </div>
+                
+                <section class="no-box">
+                    <h2>helluarrr stranger!</h2>
+                    <p>I see you've found my little corner</p>
+                    <p>stay a while. snoop around in me- no like.. my corner.. FUCK</p>
+                </section>
+            </div>
+
+            <!-- GUESTBOOK -->
+            <section class="guestbook">
+                <h2>leave me a letter ✉️</h2>
+                <p>tell me a secret or say hi</p>
+                <form action="https://formspree.io/f/xjyrgnvw" method="POST">
+                    <textarea name="message" placeholder="dear max..." required></textarea>
+                    <button type="submit" class="social-button">Send Letter</button>
+                </form>
+            </section>
+        </div>
+
+        <!-- PAGE 2: ABOUT -->
+        <div id="about-page" class="page-content">
+            <section class="no-box">
+                <h2>'bout meeey</h2>
+                <p>I've got a lot of names, you can call me Max for now, Maxine if it tickles your fancy *tickle tickle*</p>
+                <p>ts is a little piece of what's been scratching my brain lately</p>
+            </section>
+        </div>
+
+        <!-- PAGE 3: DIARY -->
+        <div id="diary-page" class="page-content">
+            <h2>me diary-ah</h2>
+            <a href="#" class="diary-box">
+                <h3>Entry 1: The Website</h3>
+                <p>I finally made my own little corner on the internet...</p>
+            </a>
+            <a href="#" class="diary-box">
+                <h3>Entry 2: Sad Cat</h3>
+                <p>Feeling a bit weird today. Here is a picture of a cat.</p>
+            </a>
+        </div>
+
+        <!-- PAGE 4: FAVORITES -->
+        <div id="favorites-page" class="page-content">
+            <section class="no-box">
+                <h2>things I luv :3</h2>
+                <p>flowers, cars, music, stuff...</p>
+            </section>
+        </div>
+
+        <!-- PAGE 5: SECRET ALBUM (Easter Egg) -->
+        <div id="album-page" class="page-content">
+            <section>
+                <h2>secret stash 📸</h2>
+                <p>you found the secret!</p>
+
+                <!-- Go back button -->
+                <button class="social-button nav-link" data-target="home" style="margin-bottom: 20px; display: inline-block;">
+                    ← Go back home
+                </button>
+
+                <div class="photo-grid">
+                    <!-- Updated the image name here too! -->
+                    <img src="xoxo.jpg" alt="me">
+                    <!-- Add more images here later! -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- POP UP SECTION -->
+    <div class="social-dropdown">
+        <button id="open-popup" class="social-button">my other hideouts :3</button>
+        
+        <div id="my-popup" class="popup-overlay">
+            <div class="popup-content">
+                <h3>find me here!</h3>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/sadcatinthedisco" target="_blank" class="icon-link">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://t.me/sadfishindadisco" target="_blank" class="icon-link">
+                        <i class="fa-brands fa-telegram"></i>
+                    </a>
+                </div>
+                <button id="close-popup" class="close-button">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>made with luv, by yours truely, cat|max|rebecca|bubbles|mrs.a?</p>
+    </footer>
+
+</body>
+</html>
